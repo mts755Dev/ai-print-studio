@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(100% 0 0);
+  --color-foreground: oklch(15% 0 0);
+  
+  /* Orange primary - #FF8C00 */
+  --color-primary: oklch(70% 0.18 50);
+  --color-primary-foreground: oklch(100% 0 0);
+  
+  /* Light orange secondary */
+  --color-secondary: oklch(97% 0.02 50);
+  --color-secondary-foreground: oklch(15% 0.18 50);
+  
+  /* Grays */
+  --color-muted: oklch(96% 0 0);
+  --color-muted-foreground: oklch(45% 0 0);
+  
+  --color-accent: oklch(97% 0.02 50);
+  --color-accent-foreground: oklch(15% 0.18 50);
+  
+  --color-destructive: oklch(60% 0.23 25);
+  --color-destructive-foreground: oklch(100% 0 0);
+  
+  --color-border: oklch(90% 0 0);
+  --color-input: oklch(90% 0 0);
+  --color-ring: oklch(70% 0.18 50);
+  
+  --color-card: oklch(100% 0 0);
+  --color-card-foreground: oklch(15% 0 0);
+  
+  --color-popover: oklch(100% 0 0);
+  --color-popover-foreground: oklch(15% 0 0);
+  
+  --radius: 0.5rem;
+}
+
+.dark {
+  --color-background: oklch(10% 0 0);
+  --color-foreground: oklch(98% 0 0);
+  
+  --color-primary: oklch(70% 0.18 50);
+  --color-primary-foreground: oklch(100% 0 0);
+  
+  --color-secondary: oklch(15% 0 0);
+  --color-secondary-foreground: oklch(98% 0 0);
+  
+  --color-muted: oklch(15% 0 0);
+  --color-muted-foreground: oklch(65% 0 0);
+  
+  --color-accent: oklch(15% 0 0);
+  --color-accent-foreground: oklch(98% 0 0);
+  
+  --color-destructive: oklch(40% 0.18 25);
+  --color-destructive-foreground: oklch(98% 0 0);
+  
+  --color-border: oklch(20% 0 0);
+  --color-input: oklch(20% 0 0);
+  --color-ring: oklch(70% 0.18 50);
+  
+  --color-card: oklch(10% 0 0);
+  --color-card-foreground: oklch(98% 0 0);
+  
+  --color-popover: oklch(10% 0 0);
+  --color-popover-foreground: oklch(98% 0 0);
+}
+
+/* Scroll Improvements */
+.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 6px;
+  border: 3px solid hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* Focus Styles */
+*:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background: hsl(var(--primary) / 0.2);
+  color: hsl(var(--foreground));
+}
